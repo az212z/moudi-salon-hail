@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://az212z.github.io/moudi-salon-hail/sitemap.xml
